@@ -1,0 +1,7 @@
+Band count: 500
+Comparison p0 < 0.205 on [0.220, 0.237]: PASS
+Relative comparison interval (scaled): 237000000000000 445000000000000
+Integer scale: 1000000000000000
+Verified adjacent intervals: 25
+Lower bound on 31 beta^2 D / (exp(beta)-1), scaled: 1001088682567839
+Strict comparison for epsilon = 1/30: PASS
